@@ -1,0 +1,461 @@
+
+/* HEADER */
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-radius: 20px;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    width: 1500px;
+}
+.content h4{
+    font-size: 13px;
+}
+.content p{
+    font-size: 11px;
+}
+.destinationContent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 400px;
+    height: 60px;
+    padding: 0 15px;
+    border-right: 1px solid gray;
+}
+.promoContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    width: 250px;
+}
+.promoContent a{
+    font-weight: 600;
+    color: #0069b3;
+    text-decoration: none;
+}
+.promoContent img{
+    width: 20%;
+}
+.backContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gray;
+    border-right: 1px solid gray;
+    padding-right: 55px;
+    height: 55px;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.backContent i{
+    border: 1px solid gray;
+    border-radius: 50%;
+    padding: 5px;
+}
+.mainContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    border-right: 1px solid gray;
+    width: 200px;
+    height: 60px;
+}
+.from{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    width: 100px;
+}
+.changeContent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 20px;
+    height: 60px;
+    border-right: 1px solid gray;
+}
+.changeContent a{
+    text-decoration: none;
+    color: #002f5f;
+    font-size: 13px;
+    border: 1px solid #002f5f;
+    border-radius: 5px;
+    padding: 10px 25px;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: 20px 80px;
+    width: 1400px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.info h4{
+    font-size: 16px;
+    font-weight: 500;
+    color: #0069b3;
+}
+.info p{
+    font-size: 13px;
+    font-weight: 600;
+    color: #e94200;
+    width: fit-content;
+    padding: 12px;
+    background: #f6e6e1;
+    border: 1px solid #f0a076;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+/* DATE */
+.date-selector {
+    display: flex;
+    align-items: center;
+    background: #f8f8fc;
+    border-radius: 12px;
+    margin-top: 40px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.arrow {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: #0069b3;
+    font-weight: 600;
+    font-size: 12px;
+    text-align: center;
+    width: 110px;
+}
+
+.arrow:hover {
+    background-color: #e0e0e0;
+}
+
+.date-item {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 12px;
+    border-left: 1px solid #ddd;
+    cursor: pointer;
+    color: #258ac6;
+    transition: background 0.3s ease;
+    flex: 1;
+}
+
+.date-item:first-child {
+    border-left: none;
+}
+
+.date-item:hover:not(.selected) {
+    background-color: #f0f0f0;
+}
+
+.date-item p {
+    display: block;
+    color: #0069b3;
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.selected {
+    background-color: #0069b3;
+    color: white;
+}
+
+.selected p{
+    color: white;
+}
+
+/* SORTIR */
+.sortir {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 25px 0;
+    margin-top: 45px;
+    border-radius: 2px;
+    border: 1px solid #ddd;
+    border-right: transparent;
+    border-left: transparent;
+}
+.label {
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.button-group {
+    display: flex;
+    gap: 24px;
+    flex-grow: 1;
+}
+
+.button {
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: gray;
+    border: 1px solid #ccc;
+    background: transparent;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background: #f0f0f0;
+}
+
+.button.active {
+    color: #0a2540;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.button-icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    color: gray;
+    background: transparent;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.button-icon i {
+    color: gray;
+    font-size: 13px;
+}
+
+.button-icon:hover {
+    background-color: #f0f0f0;
+}
+
+/* TICKET */
+.card{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+.topCard{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.topCard h4{
+    font-weight: 500;
+    font-size: 14px;
+}
+.topCard p{
+    color: gray;
+    font-size: 12px;
+}
+.mainCard{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+.contentCard{
+    display: flex;
+    gap: 64px;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    padding: 25px;
+}
+.card-jemb{
+    display: flex;
+    justify-content: space-between;
+    width: 540px;
+}
+.destCard{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 480px;
+}
+.desc{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 150px;
+    height: 120px;
+    padding: 0 10px;
+}
+.desc h3{
+    color: #0a2540;
+    font-size: 28px;
+}
+.desc h4{
+    color: #0a2540;
+    font-size: 14px;
+}
+.desc p{
+    color: gray;
+    font-size: 12px;
+}
+.desc a{
+    font-size: 13px;
+    text-decoration: none;
+    color: #0069b3;
+}
+.plane h4{
+    font-weight: 500;
+    color: #0a2540;
+}
+.plane p{
+    font-size: 13px;
+    color: gray;
+}
+.planeIcon{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 8px;
+    margin-top: 5px;
+}
+.planeIcon p{
+    font-size: 10px;
+}
+.jadwal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+.logoJadwal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 96px;
+    position: relative;
+}
+.logoJadwal img{
+    width: 48px;
+    height: 48px;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+.jadwal p{
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* CARD CLICK */
+.ticket{
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    border: 1px solid rgb(239, 239, 239);
+    border-radius: 13px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 250px;
+    height: 130px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.ticket:hover{
+    transform: translateX(10px) rotateX(5deg) rotateY(5deg);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+}
+.judulTicket{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(251, 241, 237);
+    gap: 8px;
+    padding: 11px 10px;
+}
+.judulTicket span{
+    color: #214e77;
+    font-weight: bold;
+    font-size: 13px;
+}
+.judulTicket div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.judulTicket p{
+    color: red;
+    font-size: 11px;
+}
+.mainTicket{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px;
+}
+.mainTicket p{
+    font-size: 11px;
+    color: gray;
+}
+.mainTicket h6{
+    text-decoration: line-through;
+    font-size: 10px;
+    color: gray;
+}
+.mainTicket h4{
+    font-weight: bolder;
+    font-size: 23px;
+    color: #33597f;
+}
+.mainTicket span{
+    color: gray;
+    font-size: 13px;
+}
+.earnTicket p{
+    color: #00768c;
+    font-weight: bold;
+    font-size: 12px;
+}
+.earnTicket{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}

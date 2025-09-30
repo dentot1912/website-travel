@@ -1,0 +1,455 @@
+.main-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px;
+    width: 1500px;
+}
+.container a{
+    font-weight: bold;
+    font-size: 14px;
+    color: #0069b3;
+}
+
+/* CARD */
+.section-left{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.card{
+    width: 900px;
+    padding: 20px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.top-card{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 24px;
+}
+.top-card p{
+    font-weight: bold;
+    font-size: 13px;
+}
+.top-card i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    font-size: 14px;
+    background: #f8f8fc;
+    border-radius: 50%;
+}
+
+/* CARD CONTENT */
+.card-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+}
+.card-title h1{
+    font-size: 18px;
+    color: #002f5f;
+}
+
+/* CONTENT */
+.content{
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+    gap: 32px;
+}
+.content-destination{
+    display: flex;
+    gap: 128px;
+    text-align: center;
+    position: relative;
+}
+.content-detail{
+    display: flex;
+    gap: 24px;
+}
+.content-jadwal{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.content-jadwal p{
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+}
+.content-jadwal h5{
+    font-size: 16px;
+}
+.content-destination i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #f1f1f2;
+    z-index: 99;
+}
+.line {
+    width: 50%;
+    height: 2px;
+    background-color:#f1f1f2;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 25%;
+}
+
+/* ACTION */
+.card-action{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 32px;
+    gap: 16px;
+}
+.card-action a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    width: 200px;
+    height: 45px;
+    gap: 16px;
+    border: 1px solid #0069b3;
+    border-radius: 8px;
+    transition: all 0.5s ease-in-out;
+}
+.card-action a:first-child{
+    border: none;
+}
+.card-action a:hover{
+    background: rgba(4, 98, 165, 0.032)
+}
+
+/* CONTACT */
+.detail-section{
+    display: flex;
+    gap: 64px;
+}
+.detail-passenger{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 32px;
+}
+.detail-passenger h1{
+    font-size: 18px;
+    color: #002f5f;
+}
+.detail-passenger h2{
+    margin: 8px 0 16px 0;
+}
+.detail-passenger h3{
+    font-size: 16px;
+}
+.detail-passenger h4{
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.detail-passenger p{
+    font-size: 14px;
+    color: gray;
+}
+.detail-content{
+    display: flex;
+    flex-direction: column;
+    width: 900px;
+    padding: 20px;
+    gap: 16px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* INPUT CONCTACT */
+.contact-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Dua kolom */
+    gap: 16px;
+    max-width: 900px; /* Atur lebar maksimal */
+}
+
+.form-phone,
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+    position: relative;
+}
+
+.label-container {
+    position: absolute;
+    top: -8px;
+    left: 8px;
+    padding: 0 6px;
+    background: white;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.form-group .group-icon{
+    display: flex;
+    position: absolute;
+    right: 15px;
+    top: 25%;
+    font-size: 20px;
+    color: gray;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+}
+
+#sapa.show{
+    transform: rotate(-180deg);
+}
+
+.form-group .group-icon:last-child{
+    font-size: 30px;
+}
+
+.label-container span {
+    color: red;
+}
+
+.contact-input {
+    width: 100%;
+    padding: 18px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+/*  */
+.form-phone .contact-input{
+    width: 50%;
+}
+
+.contact-input:hover {
+    border-color: #666;
+}
+
+.contact-input:focus {
+    border: 2px solid #007bff;
+    outline: none;
+}
+
+.error-message {
+    font-size: 11px;
+    color: gray;
+    display: none;
+    margin-left: 8px;
+}
+
+
+/* TICKET */
+.card-ticket{
+    width: 450px;
+    height: 500px;
+    margin-top: 50px;
+    padding: 18px 24px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.card-ticket h1{
+    font-size: 18px;
+    color: #002f5f;
+}
+.card-ticket .card-title{
+    justify-content: flex-start;
+    gap: 16px;
+}
+.card-ticket .top-card{
+    align-items: flex-start;
+    flex-direction: column;
+}
+.card-ticket h4{
+    font-weight: bolder;
+    font-size: 14px;
+    color: #002f5f;
+}
+.card-ticket p{
+    font-size: 12px;
+    color: gray;
+}
+.card-passenger{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 12px;
+}
+
+/* detail-ticket */
+.detail-ticket{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ticket-content{
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ddd;
+}
+.card-ticket a{
+    font-weight: 500;
+}
+.card-ticket a:hover{
+    text-decoration: underline;
+}
+.detail-ticket h5{
+    font-weight: bold;
+}
+
+/* ticket-price */
+.ticket-price{
+    display: flex;
+    flex-direction: column;
+    margin-top: 24px;
+    gap: 16px;
+}
+
+/* Tombol Outline */
+.button-group{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+}
+.btn-outline {
+    width: 220px;
+    padding: 19px;
+    font-size: 13px;
+    color: #0056b3;
+    border: 1px solid #0056b3;
+    background-color: transparent;
+    border-radius: 50px;
+    cursor: pointer;
+    user-select: none;
+    -moz-user-select: none;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+/* Tombol Solid */
+.btn-solid {
+    width: 230px;
+    padding: 19px;
+    font-size: 13.5px;
+    font-weight: bold;
+    color: white;
+    background-color: #0069b3;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    user-select: none;
+    -moz-user-select: none;
+    transition: all 0.3s ease;
+}
+
+.btn-solid:hover {
+    background-color: #004494;
+}
+.detail-content-tarif{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 900px;
+    padding: 20px;
+    gap: 16px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.detail-content-tarif ul{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    width: 90%;
+    margin-left: 24px;
+    margin-bottom: 12px;
+}
+.detail-content-tarif li{
+    font-size: 13px;
+    color: gray;
+}
+.detail-content-tarif h6{
+    width: fit-content;
+    padding: 16px;
+    border-radius: 50px;
+    font-size: 15px;
+    color: #002f5f;
+    background: #f8f8fc;
+}
+
+/* DROPDOWN */
+.down{
+    cursor: pointer;
+}
+.dropdown-menu {
+    list-style: none;
+    padding: 8px 0;
+    margin: 5px 0 0 0;
+    background: #fff;
+    display: none;
+    position: absolute;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 410px;
+    transform: scale(0);
+    transform-origin: top;
+    top: 60px;
+    cursor: pointer;
+    z-index: 99;
+    transition: transform 0.2s ease-in-out;
+}
+.dropdown-menu.show {
+    display: block;
+    transform: scale(1);
+}
+.dropdown-menu li {
+    padding: 10px;
+    cursor: pointer;
+}
+.dropdown-menu .active{
+  background-color: #edf4fb;
+}
+.dropdown-menu .active:hover{
+  background-color: #e3eefa;
+}
+.dropdown-menu li:hover {
+    background-color: #f0f0f0;
+}
+.card-title p{
+    font-weight: bold;
+    font-size: 12px;
+    color: #0069b3;
+}

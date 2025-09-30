@@ -1,0 +1,429 @@
+.main-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px;
+    width: 1500px;
+}
+.container a{
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    color: #0069b3;
+}
+.menu-transaction{
+    display: flex;
+    justify-content: space-between;
+    margin: 32px 48px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 24px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    color: #0069b3;
+    font-size: 14px;
+    width: 940px;
+    max-width: 980px;
+}
+.card.voucher,
+.card.detail{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 20px;
+    width: 380px;
+}
+.card.voucher{
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+.card.voucher h2{
+    margin-bottom: 12px;
+}
+input{
+    background: none;
+    outline: none;
+    border: 1px solid #ddd;
+    width: 340px;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 32px;
+}
+input::placeholder{
+    color: #ddd;
+}
+.card.voucher button{
+    position: relative;
+    width: 340px;
+    margin-top: 8px;
+    background-color: rgb(215, 28, 28);
+    border: none;
+    border-radius: 32px;
+    color: white;
+    padding: 12px;
+    cursor: pointer;
+    overflow: hidden;
+}
+.card.voucher button::after{
+    position: absolute;
+    content: '';
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: transparent;
+    transition: all 0.3s ease-in-out;
+}
+.card.voucher  button:active::after{
+    background-color: rgba(215, 215, 217, 0.2);
+    width: 400px;
+    height: 400px;
+}
+.card.detail i{
+    background-color: #0069b3;
+    color: white;
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 50%;
+}
+ul{
+    list-style: none;
+    margin-top: 16px;
+}
+.payment-list{
+    display: flex;
+    flex-direction: column;
+    padding: 4px;
+    border: 1px solid #ddd;
+    max-height: 48px;
+    border-left: none;
+    border-right: none;
+    text-decoration: none;
+    color: black;
+    user-select: none;
+    -moz-user-select: none;
+    transition: background 0.4s ease-in-out, max-height 0.2s ease-in-out;
+}
+.payment-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: color 0.4s ease-in-out, scale 0.4s ease-in-out;
+}
+.payment-list:hover:not(.expanded) {
+    background: #f9fafc;
+}
+.payment-list:hover:not(.expanded) .payment-content {
+    color: #28447a;
+    scale: 0.96;
+    font-weight: bold;
+}
+
+.payment-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.payment-image i{
+    font-size: 16px;
+}
+.payment-image img{
+    width: 38px;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+/* Card Information */
+.card-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-right: none;
+    border-left: none;
+    width: 100%;
+    min-height: 72px;
+}
+.card-text p{
+    color: gray;
+    font-size: 12px;
+}
+.card.text h4{
+    text-transform: uppercase;
+}
+
+/* Dropdown */
+.payment-list.expanded{
+    background: #f9fafc;
+    max-height: 640px;
+}
+.payment-list.expanded .payment-content i{
+    display: none;
+}
+.payment-list.expanded .payment-content{
+    padding: 4px 16px;
+    background: linear-gradient(to right, #28447a, #edf1f8);
+    border-radius: 32px;
+    color: white;
+}
+.dropdown-content {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+.payment-list.expanded .dropdown-content {
+    opacity: 1;
+    pointer-events: auto;
+}
+.card-text.payment{
+    border: none;
+}
+.card-text.payment h5{
+    color: #28447a;
+    font-size: 10px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.card-text.payment h6{
+    color: #28447a;
+    font-size: 10px;
+    margin-top: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.card-text.payment p{
+    font-size: 14px;
+    margin: 8px 0;
+}
+.card-text.payment span{
+    font-size: 12px;
+    padding: 4px 8px;
+    margin-right: 12px;
+    border-radius: 50%;
+    background: #5cd6ee;
+    color: white;
+}
+.card-text.payment .alert{
+    color: red;
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Box Confirm */
+.viewBox {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none; /* prevent interaction unless active */
+    z-index: 100;
+}
+
+/* Modal content */
+.confirm-details {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.3s ease;
+    color: #5c5c5c;
+    background: #fff;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    pointer-events: none;
+}
+
+/* When active */
+.confirm-details.active {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+/* Button styling */
+.close-btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 14px;
+    background-color: #ccc;
+    border: none;
+    border-radius: 32px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.close-btn.confirm {
+    box-shadow: 0 0 8px #28447a;
+    background-color: #28447a;
+    transition: background 0.2s ease;
+}
+.confirm-details h1{
+    color: #28447a;
+    font-size: 24px;
+}
+.confirm-details p{
+    font-size: 13px;
+    margin: 8px 0;
+    color: gray;
+}
+
+/* Overlay */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 99;
+}
+.viewSucces{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none; /* prevent interaction unless active */
+    background: url('https://lalacatering.net/wp-content/uploads/2019/09/background-putih_233473.jpg');
+    background-position: right;
+    opacity: 0;
+    z-index: 998;
+}
+.success-container {
+    position: fixed;
+    width: 120px;
+    height: 120px;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    pointer-events: none;
+    opacity: 0;
+    z-index: 999;
+}
+
+.viewSucces.show,
+.viewSucces.show .success-container{
+    opacity: 1;
+}
+
+.viewSucces.show .circle-succes {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #4CAF50, #43A047);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.3);
+    transform: scale(0);
+    animation: popIn 0.5s ease-out forwards;
+}
+
+.viewSucces.show .circle-succes svg {
+    width: 100px;
+    height: 100px;
+}
+
+.viewSucces.show .checkmark {
+    stroke: white;
+    stroke-width: 5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 48;
+    stroke-dashoffset: 48;
+    animation: draw 0.8s forwards ease-in-out 0.5s;
+    user-select: none;
+    -moz-user-select: none;
+}
+
+.viewSucces.show .message {
+    position: absolute;
+    left: 50%;
+    top: 90%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-size: 1.2rem;
+    max-width: 500px;
+    min-width: 350px;
+    padding: 20px 30px;
+    border-radius: 12px;
+    opacity: 0;
+    animation: slideFadeIn 0.8s ease forwards 1s;
+}
+
+.viewSucces.show .line {
+    position: absolute;
+    left: 50%;
+    top: 90%;
+    transform: translateX(-50%);
+    width: 0; /* Mulai dari 0 */
+    height: 2px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    animation: growWidth 1s ease forwards 1.5s; /* Animasi baru */
+}
+
+@keyframes growWidth {
+    from {
+        width: 0;
+    }
+    to {
+        width: 256px; /* Lebar akhirnya */
+    }
+}
+
+
+.message h1 {
+    color: #333;
+    font-size: 20px;
+}
+
+.message p{
+    color: gray;
+    font-size: 12px;
+}
+
+@keyframes draw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes popIn {
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes slideFadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 20px); /* geser ke bawah sedikit */
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0); /* posisi normal */
+    }
+}
